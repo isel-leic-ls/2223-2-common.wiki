@@ -48,6 +48,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
   
 - W10 - 1/5 - 6/5
   - Evaluations
+  - DOM, events, etc.
   - Phase 3.
 
 - W11 - 8/5 - 13/5 - Remote
