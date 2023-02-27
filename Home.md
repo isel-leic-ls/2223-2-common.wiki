@@ -2,7 +2,7 @@ Informations
 
 [LEIC41D and LEIC41N](LEIC41DandLEIC41N)
 
-[LEIC42D](LEIC42D)
+[LEIC41D](LEIC41D)
 
 ---
 [Calendar](calendar)
