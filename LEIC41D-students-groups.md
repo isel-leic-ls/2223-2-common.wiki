@@ -3,7 +3,7 @@ Example:
 
 * g00 - identifier1, identifier2, identifier3
 * g01 - 48253, 48335, 48281
-* g02 - 
+* g02 - 47190, 47076, 49480
 * g03 - 
 * g04 - 
 * g05 - 
