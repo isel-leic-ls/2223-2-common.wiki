@@ -10,7 +10,7 @@ Example:
 * g06 - 
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
 * g08 - 
-* g09 - 
+* g09 - TiagoNeves9, Tareko13, Danielmalhoantunes
 * g10 -
 * g11 -
 * g12 - 
