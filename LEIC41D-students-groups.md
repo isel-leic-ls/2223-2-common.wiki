@@ -8,7 +8,7 @@ Example:
 * g04 - 
 * g05 - 
 * g06 - 
-* g07 - GoncAndralves, joaobonachoA49437, 
+* g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - 
 * g09 - 
 * g10 -
