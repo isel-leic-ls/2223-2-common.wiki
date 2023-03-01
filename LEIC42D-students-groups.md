@@ -6,7 +6,7 @@ Example:
 * g02 - 
 * g03 - 
 * g04 - 
-* g05 - 
+* g05 - mikemreira, JViegas5
 * g06 - 
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
 * g08 - 
