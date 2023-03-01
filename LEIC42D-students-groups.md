@@ -7,7 +7,7 @@ Example:
 * g03 - 
 * g04 - 
 * g05 - mikemreira, JViegas5
-* g06 - 
+* g06 - 47719, jnico00
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
 * g08 - 
 * g09 - TiagoNeves9, Tareko13, Danielmalhoantunes
