@@ -11,7 +11,7 @@ Example:
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - 
 * g09 - 
-* g10 -
+* g10 - 48642, 49472, 49471
 * g11 -
 * g12 - 
 ---
