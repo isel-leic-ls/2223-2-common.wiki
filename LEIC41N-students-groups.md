@@ -6,7 +6,7 @@ Example:
 * g02 - a-monteiro, BrunoVentura47240
 * g03 - filipemacao, mlcmartins
 * g04 - 47186JoaoSilva, yeetus-deletus-neves
-* g05 - 
+* g05 - manuel-48052, sergiomiguelzorro, bmtavares
 * g06 - 
 * g07 - 
 * g08 - 
