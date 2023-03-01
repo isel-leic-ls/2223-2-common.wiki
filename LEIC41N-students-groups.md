@@ -7,7 +7,7 @@ Example:
 * g03 - filipemacao, mlcmartins
 * g04 - 47186JoaoSilva, yeetus-deletus-neves
 * g05 - manuel-48052, sergiomiguelzorro, bmtavares
-* g06 - 
+* g06 - Dinis-Laranjeira
 * g07 - 
 * g08 - 
 * g09 - 
