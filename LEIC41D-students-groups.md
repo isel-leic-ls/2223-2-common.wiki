@@ -9,7 +9,7 @@ Example:
 * g05 - 48294, 44829, 
 * g06 - 
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
-* g08 - 
+* g08 - R1c4rdCo5t4, wartuga,
 * g09 - 
 * g10 - 48642, 49472, 49471
 * g11 -
