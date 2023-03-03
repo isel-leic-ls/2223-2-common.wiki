@@ -11,7 +11,7 @@ Example:
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
 * g08 - 
 * g09 - TiagoNeves9, Tareko13, Danielmalhoantunes
-* g10 -
+* g10 - 47188inesmartins, Iara11, filipa3110
 * g11 - Jose-Borges, Rovisco23, JMota49508
 * g12 - 
 ---
