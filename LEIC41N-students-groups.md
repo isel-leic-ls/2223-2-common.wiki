@@ -8,7 +8,7 @@ Example:
 * g04 - 47186JoaoSilva, yeetus-deletus-neves
 * g05 - manuel-48052, sergiomiguelzorro, bmtavares
 * g06 - Dinis-Laranjeira
-* g07 - 
+* g07 - cteixeira1972
 * g08 - 
 * g09 - 
 * g10 -
