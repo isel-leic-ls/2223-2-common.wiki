@@ -13,5 +13,5 @@ Example:
 * g09 - TiagoNeves9, Tareko13, Danielmalhoantunes
 * g10 - 47188inesmartins, Iara11, filipa3110
 * g11 - Jose-Borges, Rovisco23, JMota49508
-* g12 - 
+* g12 - TiagoSilvaA46005
 ---
