@@ -7,7 +7,7 @@ Example:
 * g03 - 48275, 48307, 48323 
 * g04 - 49469, 47269, 
 * g05 - 48294, 44829, 
-* g06 - 
+* g06 - 44799
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - R1c4rdCo5t4, wartuga,
 * g09 - 
