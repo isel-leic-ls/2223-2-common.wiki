@@ -9,7 +9,7 @@ Example:
 * g05 - mikemreira, JViegas5
 * g06 - 47719, jnico00
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
-* g08 - 
+* g08 - fontes71, joseam10, Aureliu555
 * g09 - TiagoNeves9, Tareko13, Danielmalhoantunes
 * g10 - 47188inesmartins, Iara11, filipa3110
 * g11 - Jose-Borges, Rovisco23, JMota49508
