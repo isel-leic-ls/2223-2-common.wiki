@@ -2,7 +2,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 Example: 
 
 * g00 - identifier1, identifier2, identifier3
-* g01 - 48253, 48335, 48281
+* g01 - Sideghost, RodrigoHCorreia, AdMorgado
 * g02 - 47190, 47076, 49480
 * g03 - 48275, 48307, 48323 
 * g04 - 49469, 47269, 
