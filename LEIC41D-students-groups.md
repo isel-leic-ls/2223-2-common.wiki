@@ -6,7 +6,7 @@ Example:
 * g02 - 47190, 47076, 49480
 * g03 - 48275, 48307, SimaoCabral 
 * g04 - 49469, Jorgulas, 49475
-* g05 - 48294, 44829, 
+* g05 - KaiweiDong, delciog
 * g06 - 44799
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - R1c4rdCo5t4, wartuga,
