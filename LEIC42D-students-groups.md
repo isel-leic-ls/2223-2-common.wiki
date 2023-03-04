@@ -6,7 +6,7 @@ Example:
 * g02 - tiagomartinhoo, bodeborder
 * g03 - RicardoPinto26, Luis-Macario, Francisco-Medeiros00
 * g04 - henriqueaguas, A48254-JoseMenezes, joaorvm
-* g05 - mikemreira, JViegas5
+* g05 - mikemreira, JViegas5, MiguelAgostinho1
 * g06 - 47719, jnico00
 * g07 - DiogoFAS, LordKoff-cmd, AndreGraca3 
 * g08 - fontes71, joseam10, Aureliu555
