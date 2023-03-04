@@ -3,7 +3,7 @@ Example:
 
 * g00 - identifier1, identifier2, identifier3
 * g01 - 
-* g02 - 
+* g02 - tiagomartinhoo, bodeborder
 * g03 - RicardoPinto26, Luis-Macario, Francisco-Medeiros00
 * g04 - henriqueaguas, A48254-JoseMenezes, joaorvm
 * g05 - mikemreira, JViegas5
