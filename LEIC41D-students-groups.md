@@ -4,7 +4,7 @@ Example:
 * g00 - identifier1, identifier2, identifier3
 * g01 - Sideghost, RodrigoHCorreia, AdMorgado
 * g02 - 47190, 47076, 49480
-* g03 - 48275, 48307, 48323 
+* g03 - 48275, 48307, SimaoCabral 
 * g04 - 49469, Jorgulas, 49475
 * g05 - 48294, 44829, 
 * g06 - 44799
