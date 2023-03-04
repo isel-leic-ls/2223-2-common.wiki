@@ -15,4 +15,5 @@ Example:
 * g11 - 49450,49489,49494
 * g12 - 49513, 48666
 * g13 - ZeMaheli
+* g14 - afonso-cabaco
 ---
