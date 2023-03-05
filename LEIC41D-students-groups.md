@@ -3,7 +3,7 @@ Example:
 
 * g00 - identifier1, identifier2, identifier3
 * g01 - Sideghost, RodrigoHCorreia, AdMorgado
-* g02 - 47190, 47076, Nicolau01
+* g02 - 47190LEIC-Teresa, 47076_MarianaMuñoz, Nicolau01
 * g03 - LeandroDuarte222, FabioManuelVigario, SimaoCabral 
 * g04 - 49469, Jorgulas, 49475
 * g05 - KaiweiDong, delciog
