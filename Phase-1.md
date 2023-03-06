@@ -111,7 +111,7 @@ During the development of this phase other files can (and should) be created, in
 
 ## Report and HTTP API Documentation
 
-* The phase 1 delivery must include a technical report, in the docs repository folder, using the following [template](Technical-Report-Template).
+* The phase 1 delivery must include a technical report, in the docs repository folder, using the following [template](Report-Template).
 
 * It also has to include the HTTP API documentation required for a frontend client application to use this API. This documentation should not include any information about the internal backend implementation. Students are encoraged to follow [OpenAPI](https://oai.github.io/Documentation/specification.html) specification. 
 
