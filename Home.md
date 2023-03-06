@@ -24,7 +24,7 @@ Informations
 
 ---
 
-[Phase 1](Phase 1)
+[Phase 1 Draft](Phase-1)
 
 [Phase 2]()
 
