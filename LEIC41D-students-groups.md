@@ -7,7 +7,7 @@ Example:
 * g03 - LeandroDuarte222, FabioManuelVigario, SimaoCabral 
 * g04 - 49469, Jorgulas, 49475
 * g05 - KaiweiDong, delciog
-* g06 - 44799
+* g06 - andrefilthy
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - R1c4rdCo5t4, wartuga,
 * g09 - tiagoneutel, DanielPojega
