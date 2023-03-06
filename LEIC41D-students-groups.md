@@ -11,7 +11,7 @@ Example:
 * g07 - GoncAndralves, joaobonachoA49437, JuhMota
 * g08 - R1c4rdCo5t4, wartuga,
 * g09 - tiagoneutel, DanielPojega
-* g10 - 48642, 49472, 49471
+* g10 - DanielSousa01, GuilhermeF03, PedroMacedoo
 * g11 - 49450,49489,49494
 * g12 - TiagoFrazao01, Diogofmr
 * g13 - ZeMaheli
