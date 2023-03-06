@@ -13,7 +13,7 @@ Example:
 * g09 - tiagoneutel, DanielPojega
 * g10 - 48642, 49472, 49471
 * g11 - 49450,49489,49494
-* g12 - 49513, 48666
+* g12 - TiagoFrazao01, Diogofmr
 * g13 - ZeMaheli
 * g14 - afonso-cabaco
 * g15 - GoncaloSilva49451, FranciscoEngenheiro, MiguelRaposo49456
