@@ -84,7 +84,7 @@ Development of the backend service, the backend service must expose an HTTP API 
 
 ## Non-functional requirements ##
 
-The backend must be developed with Kotlin technology. To handle/receive HTTP requests, the [HTTP4K](https://www.http4k.org) library must be used. The body serialization/deserialization should be done using the [kotlinx.serialization library](https://kotlinlang.org/docs/serialization.html)- You can see a functional usage example of both libraries [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt).
+The backend must be developed with Kotlin technology. To handle/receive HTTP requests, the [HTTP4K](https://www.http4k.org) library must be used. The body serialization/deserialization should be done using the [kotlinx.serialization library](https://kotlinlang.org/docs/serialization.html)- You can see a functional usage example of both libraries [here](https://github.com/isel-leic-ls/2122-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt).
 The data that are specific to the application, which can be created, altered and deleted must be **stored in a Postgres database**. Tests run using data stored in memory, not the database. 
  
 The following non-functional requirements will be highly valued. 
