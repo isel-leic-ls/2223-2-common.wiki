@@ -56,7 +56,6 @@ Development of the backend service, the backend service must expose an HTTP API 
 
 * Creates a new list on a board, given the following parameters
     * `name` - list name.
-    * `index` (optional) - relative position of the list in the board. If absent, the list is added to the end.
 
   Returns the list unique identifier.
 
@@ -76,8 +75,7 @@ Development of the backend service, the backend service must expose an HTTP API 
 * Get the detailed information of a card
 
 * Moves a card, given the following parameters
-    * `lix` (optional) - the destination list index.
-    * `lid` (optional, exclusive with `lix`) - the destination list identifier.
+    * `lid` - the destination list identifier.
 
 
 **NOTE**: For all operations that require authentication, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string (you can use UUID class from `java.util` package for ID generation). Students should decide which functionalities require authentication and authorization.
