@@ -7,11 +7,11 @@ Example:
 * g03 - filipemacao, mlcmartins
 * g04 - 47186JoaoSilva, yeetus-deletus-neves
 * g05 - manuel-48052, sergiomiguelzorro, bmtavares
-* g06 - Dinis-Laranjeira
+* g06 - Dinis-Laranjeira, SamirSanto
 * g07 - cteixeira1972, jrmafra, GonLourenco
-* g08 - A45935, miguelalmeida2
-* g09 - DarleneHorta
-* g10 - SamirSanto
+* g08 - A45935, miguelalmeida2, DarleneHorta
+* g09 - 
+* g10 - 
 * g11 -
 * g12 - 
 ---
