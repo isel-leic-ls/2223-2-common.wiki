@@ -74,7 +74,7 @@ Development of the backend service, the backend service must expose an HTTP API 
 
 * Get the detailed information of a card
 
-* Moves a card, given the following parameters
+* Moves a card, given the following parameter
     * `lid` - the destination list identifier.
 
 
