@@ -1,4 +1,4 @@
-# Phase 1 Draft
+# Phase 1
 
 ## Goals ##
 
