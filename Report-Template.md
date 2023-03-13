@@ -38,7 +38,7 @@ In our Open-API specification, we highlight the following aspects:
 
 (_include a list of relevant issues or details in your specification_)
 
-### Request Detalis
+### Request Details
 
 (_describe how a request goes through the different elements of your solution_)
 
