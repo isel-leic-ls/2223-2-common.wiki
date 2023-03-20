@@ -6,7 +6,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
 * Phase 0: publication on 6 March, delivery on 12 March (end of week 2).
 * Phase 1: publication on 13 March, delivery on 2 April (end of week 5).
 * Phase 2: publication on 3 April, delivery on 23 April (end of week 8).
-* Phase 3: publication on 1 May, delivery on 7 May (end of week 12).
+* Phase 3: publication on 1 May, delivery on 21 May (end of week 12).
 * Phase 4: publication on 22 May, delivery on 11 June (end of week 15).
 
 ## Weekly calendar
