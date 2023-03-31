@@ -26,7 +26,7 @@ Informations
 
 ---
 
-[Phase 2]()
+[Phase 2](Phase-2 draft)
 
 [Phase 3]()
 
