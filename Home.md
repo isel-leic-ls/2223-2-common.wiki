@@ -24,9 +24,9 @@ Informations
 
 [Phase 1](Phase-1)
 
----
+[Phase 2](Phase-2)
 
-[Phase 2 draft](Phase-2)
+---
 
 [Phase 3]()
 
