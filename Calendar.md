@@ -43,18 +43,18 @@ Weeks are considered to start on Monday and to end on Saturdays.
   - Phase 2.
   - Phase 2 delivery.
 
-- W9 - 24/4 - 29/4
-  - Project demonstrations
-  
+- W9 - 24/4 - 29/4 
+  - Project demonstrations in all section courses
+
 - W10 - 1/5 - 6/5
+  - Project demonstrations in all section courses
+
+- W11 - 8/5 - 13/5
   - Evaluations
   - DOM, events, etc.
   - Phase 3.
 
-- W11 - 8/5 - 13/5 - Remote
-  - Phase 3.
-
-- W12 - 15/5 - 20/5
+- W12 - 15/5 - 20/5 - Remote
   - Phase 3.
   - Phase 3 delivery.
 
