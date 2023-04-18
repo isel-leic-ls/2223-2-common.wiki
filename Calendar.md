@@ -44,10 +44,12 @@ Weeks are considered to start on Monday and to end on Saturdays.
   - Phase 2 delivery.
 
 - W9 - 24/4 - 29/4 
-  - Project demonstrations in all section courses
+  - LI42D - Phase 3 - Introduction
+  - LI42D - Project demonstrations
 
 - W10 - 1/5 - 6/5
-  - Project demonstrations in all section courses
+  - LI41D and LI41N - Phase 3 - Introduction
+  - LI41D and LI41N - Project demonstrations
 
 - W11 - 8/5 - 13/5
   - Evaluations
