@@ -55,7 +55,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
   - Evaluations
   - Phase 3.
 
-- W12 - 15/5 - 20/5 - Remote
+- W12 - 15/5 - 20/5
   - Phase 3.
   - Phase 3 delivery.
 
