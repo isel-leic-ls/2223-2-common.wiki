@@ -35,7 +35,7 @@ Host the application on the [Render](https://render.com).
 
 Note: The service port must be obtained from the environment variable `PORT`.
 
-### launch application in developer machine:
+### Launch application in developer machine
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 2. Do steps 2 and 3 from Hosting on Render
