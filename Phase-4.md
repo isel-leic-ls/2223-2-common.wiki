@@ -20,24 +20,26 @@ This document describes the requirements for the fourth and final phase of the S
 
 ### Hosting on Heroku
 
-Host the application on the [Heroku](https://www.heroku.com/).
-* Create an [Heroku](https://www.heroku.com) free account. Heroku is an example of a Platform-as-a-Service (PaaS) provider.
-* Install the [Heroku CLI (Command Line Interface)](https://devcenter.heroku.com/articles/heroku-cli) on all the development machines.
-* On the Heroku web site, create a new [application](https://dashboard.heroku.com/apps)
-  * The name should follow the following structure:`isel-ls-2122-2-<turma>-g<número-do-grupo>`.
-  * Select the "Europe" region.
-* On the application home page, provision the "Heroku Postgres" add-on using the "Hobby Dev - Free" plan.
-  * Add a `JDBC_DATABASE_URL` environment variable to your heroku application, using the credentials available in heroku dashboard.
-* Create the tables in the heroku postgres database, use psql, pgAdmin or a similar tool.
-* On the command line, `gradlew build`
-* Install docker desktop
-* Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2122-2-common/blob/main/Dockerfile)
-* On the command line, do `heroku container:login`.
-* Create the docker image and push the image to the Heroku Registry, on the command line, do `heroku container:push web -a isel-ls-2122-2-<turma>-g<número-do-grupo>`
-* On the command line, do `heroku container:release web -a isel-ls-2122-2-<turma>-g<número-do-grupo>`
+Host the application on the [Render](https://render.com).
+* Create an [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
+
+* On the Render web site, create a new [PostgreSQL instance](https://dashboard.render.com/new/database)
+  * Select the "Frankfurt(EU Central)" region.
+  * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
+
+* Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/Dockerfile)
+* Add the settings.gradle.kts file to the the root of the group repository, with the name of the project, see our example [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/settings.gradle.kts)
+* On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
+  * Connect your Git repository to Render
+  * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard.
+
+Note: The service port must be obtained from the environment variable `PORT`
 
 To launch application in developer machine
 
+* Install docker desktop
+* Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/Dockerfile)
+* On the command line, `gradlew build`
 * `docker build -t <name:x>` .
 * `docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URL="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>" <name:x>`
 
