@@ -18,7 +18,7 @@ This document describes the requirements for the fourth and final phase of the S
 * Produce views to create a new user (Sign In) and to obtain the user's token (Login). 
 * The received token should be stored until the user closes the browser window/tab or explicitly executes logout. 
 
-### Hosting on Heroku
+### Hosting on Render
 
 Host the application on the [Render](https://render.com).
 * Create an [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
