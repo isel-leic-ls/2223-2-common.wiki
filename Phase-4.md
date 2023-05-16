@@ -27,8 +27,8 @@ Host the application on the [Render](https://render.com).
   * Select the "Frankfurt(EU Central)" region.
   * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
 
-3. Add the `Dockerfile` to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/Dockerfile)
-4. Add the `settings.gradle.kts` file to the the root of the group repository, with the name of the project, see our example [here](https://github.com/isel-leic-ls/2223-2-common/blob/main/settings.gradle.kts)
+3. Add the `Dockerfile` to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-private-docker/main/Dockerfile)
+4. Add the `settings.gradle.kts` file to the the root of the group repository, with the name of the project, see our example [here](https://github.com/isel-leic-ls/2223-private-docker/blob/main/settings.gradle.kts)
 5. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
   * Connect your Git repository to Render
   * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard.
