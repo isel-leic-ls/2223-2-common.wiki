@@ -38,7 +38,7 @@ Note: The service port must be obtained from the environment variable `PORT`
 To launch application in developer machine
 
 1. Install docker desktop
-2. Steps 2 and three from Hosting on Render
+2. Do steps 2 and 3 from Hosting on Render
 3. On the command line, `gradlew build`
 4. `docker build -t <name:x>` .
 5. `docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URL="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>" <name:x>`
