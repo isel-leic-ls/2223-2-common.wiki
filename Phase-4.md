@@ -21,7 +21,7 @@ This document describes the requirements for the fourth and final phase of the S
 ### Hosting on Render
 
 Host the application on the [Render](https://render.com).
-1. Create an [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
+1. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
 
 2. On the Render web site, create a new [PostgreSQL instance](https://dashboard.render.com/new/database)
   * Select the "Frankfurt(EU Central)" region.
