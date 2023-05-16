@@ -29,7 +29,7 @@ Host the application on the [Render](https://render.com).
 3. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 4. Add the `Dockerfile` to the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-private-docker/blob/main/Dockerfile).
 5. On the command line, do `docker login`.
-6. Create the docker image , on the command line, do `docker build isel-ls-2223-2-<turma>-g<número-do-grupo>`
+6. Create the docker image , on the command line, do `docker build -t isel-ls-2223-2-<turma>-g<número-do-grupo> .`
 7. Push the image to the docker hub, on the command line, do `docker push isel-ls-2122-2-<turma>-g<número-do-grupo>`
 8. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
 9. Go to Account Settings and enable Deploy from external registries
