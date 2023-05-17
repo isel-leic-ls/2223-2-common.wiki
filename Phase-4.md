@@ -21,21 +21,33 @@ This document describes the requirements for the fourth and final phase of the S
 
 Host the application on the [Render](https://render.com).
 1. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
+
 2. On the Render web site, create a new [PostgreSQL instance](https://dashboard.render.com/new/database)
     * Select the "Frankfurt(EU Central)" region.
     * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
-4. On the command line, `gradlew build`
-1. Create a [docker](https://docker.com) free account; for more information about the Docker environment, check [here](https://docs.docker.com/get-started/).
-3. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-4. Add the `Dockerfile` to the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-private-docker/blob/main/Dockerfile).
-5. On the command line, do `docker login`.
-6. Create the docker image , on the command line, do `docker build -t isel-ls-2223-2-<turma>-g<número-do-grupo> .`
-7. Push the image to the docker hub, on the command line, do `docker push isel-ls-2122-2-<turma>-g<número-do-grupo>`
-8. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
-9. Go to Account Settings and enable Deploy from external registries
-10. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
+
+3. On the command line, `gradlew build`
+
+4. Create a [docker](https://docker.com) free account; for more information about the Docker environment, check [here](https://docs.docker.com/get-started/).
+
+5. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+6. Add the `Dockerfile` to the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2223-private-docker/blob/main/Dockerfile).
+
+7. On the command line, do `docker login`.
+
+8. Create the docker image , on the command line, do `docker build -t isel-ls-2223-2-<turma>-g<número-do-grupo> .`
+
+9. Push the image to the docker hub, on the command line, do `docker push isel-ls-2122-2-<turma>-g<número-do-grupo>`
+
+10. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
+
+11. Go to Account Settings and enable Deploy from external registries
+
+12. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
+
     * Select `Deploy an existing image from a registry`
-    * Insert Image URL, e.g., `docker.io/isel-ls-2122-2-<turma>-g<número-do-grupo>`
+    * Insert Image URL, `docker.io/isel-ls-2122-2-<turma>-g<número-do-grupo>`
     * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard.
 
 Note: The service port must be obtained from the environment variable `PORT`.
