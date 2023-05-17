@@ -40,11 +40,9 @@ Host the application on the [Render](https://render.com).
 
 9. Push the image to the docker hub, on the command line, do `docker push isel-ls-2122-2-<turma>-g<número-do-grupo>`
 
-10. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
+10. Go to Account Settings and enable Deploy from external registries
 
-11. Go to Account Settings and enable Deploy from external registries
-
-12. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
+11. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
 
     * Select `Deploy an existing image from a registry`
     * Insert Image URL, `docker.io/isel-ls-2122-2-<turma>-g<número-do-grupo>`
