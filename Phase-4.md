@@ -23,8 +23,10 @@ Host the application on the [Render](https://render.com).
 1. Create a [Render](https://render.com) free account. Render is an example of a Platform-as-a-Service (PaaS) provider.
 
 2. On the Render web site, create a new [PostgreSQL instance](https://dashboard.render.com/new/database)
+    * Give it the name `db-ls-2223-2-<turma>-g<número-do-grupo>`
     * Select the "Frankfurt(EU Central)" region.
     * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
+         * Note that the connection URL must be in the JDBC format (ex. `jdbc:postgresql://<host>:<port>/<database>?user=<username>&password=<password>`), so you will need to build it from the information provided in the render dashboard.
 
 3. On the command line, `gradlew build`
 
