@@ -45,7 +45,7 @@ Host the application on the [Render](https://render.com).
 11. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) 
 
     * Select `Deploy an existing image from a registry`
-    * Insert Image URL, `docker.io/isel-ls-2122-2-<turma>-g<número-do-grupo>`
+    * Insert Image URL, `docker.io/<username docker>/isel-ls-2122-2-<turma>-g<número-do-grupo>`
     * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard.
 
 Note: The service port must be obtained from the environment variable `PORT`.
