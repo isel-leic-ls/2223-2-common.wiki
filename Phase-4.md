@@ -36,9 +36,9 @@ Host the application on the [Render](https://render.com).
 
 7. On the command line, do `docker login`.
 
-8. Create the docker image , on the command line, do `docker build -t isel-ls-2223-2-<turma>-g<número-do-grupo> .`
+8. Create the docker image , on the command line, do `docker build -t <username docker>/isel-ls-2223-2-<turma>-g<número-do-grupo> .`
 
-9. Push the image to docker hub, on the command line, do `docker push isel-ls-2122-2-<turma>-g<número-do-grupo>`
+9. Push the image to docker hub, on the command line, do `docker push <username docker>/isel-ls-2122-2-<turma>-g<número-do-grupo>`
 
 10. On the Render web site, go to Account Settings and enable Deploy from external registries
 
