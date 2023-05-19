@@ -1,4 +1,4 @@
-# Phase 4 Draft
+# Phase 4
 
 ## Introduction
 
