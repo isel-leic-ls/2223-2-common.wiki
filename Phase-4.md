@@ -26,7 +26,7 @@ Host the application on the [Render](https://render.com).
     * Give it the name `db-ls-2223-2-<turma>-g<número-do-grupo>`
     * Select the "Frankfurt(EU Central)" region.
     * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
-         * Note that the connection URL must be in the JDBC format (ex. `jdbc:postgresql://<host>:<port>/<database>?user=<username>&password=<password>`), so you will need to build it from the information provided in the render dashboard.
+         * Note that the connection URL must be in the JDBC format (ex. `jdbc:postgresql://<hostname>.frankfurt-postgres.render.com:<port>/<database>?user=<username>&password=<password>`), so you will need to build it from the information provided in the render dashboard.
 
 3. On the command line, `gradlew build`
 
