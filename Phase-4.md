@@ -38,7 +38,7 @@ Host the application on the [Render](https://render.com).
 
 7. On the command line, do `docker login`.
 
-8. Create the docker image , on the command line, do `docker build -t <username docker>/img-ls-2223-2-<turma>-g<número-do-grupo> .`
+8. Create the docker image , on the command line, do `docker build -t <username docker>/img-ls-2223-2-<turma>-g<número-do-grupo> .` (for Mac computers with M1 or M2 include --platform linux/amd64)
 
 9. Push the image to docker hub, on the command line, do `docker push <username docker>/img-ls-2223-2-<turma>-g<número-do-grupo>`
 
