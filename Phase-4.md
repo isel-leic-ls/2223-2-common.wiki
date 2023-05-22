@@ -48,7 +48,7 @@ Host the application on the [Render](https://render.com).
 
     * Select `Deploy an existing image from a registry`
     * Insert Image URL, `docker.io/<username docker>/img-ls-2223-2-<turma>-g<número-do-grupo>`
-    * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard.
+    * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard (ex. `jdbc:postgresql://<hostname>.frankfurt-postgres.render.com:<port>/<database>?user=<username>&password=<password>`)
 
 Note: The service port must be obtained from the environment variable `PORT`.
 
