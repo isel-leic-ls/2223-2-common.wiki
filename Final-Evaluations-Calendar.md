@@ -22,11 +22,11 @@
 
 ## Wednesday, 2022/06/28 - Presencial
 
-* 10:00-11:00 - Grupo 7 - LEIC41D
-* 11:00-12:00 - Grupo 7 - LEIC42D
-* 12:30-13:30 - Grupo 8 - LEIC41D
-* 14:30-15:30 - Grupo 9 - LEIC41D
-* 15:30-16:30 - Grupo 9 - LEIC42D
+* 10:00-11:00 - Grupo 9  - LEIC41D
+* 11:00-12:00 - Grupo 7  - LEIC42D
+* 12:30-13:30 - Grupo 15 - LEIC41D
+* 14:30-15:30 - Grupo 7  - LEIC41D
+* 15:30-16:30 - Grupo 9  - LEIC42D
 * 17:00-18:00 - Grupo 10 - LEIC41D
 
 ## Thursday, 2022/06/29 - Remoto
@@ -51,7 +51,7 @@
 * 10:00-11:00 - Grupo 13 - LEIC42D
 * 11:00-12:00 - Grupo 14 - LEIC41D
 * 12:30-13:30 - Grupo 14 - LEIC42D
-* 14:30-15:30 - Grupo 15 - LEIC41D
+* 14:30-15:30 - Grupo 8  - LEIC41D
 * 15:30-16:30 - Grupo 15 - LEIC42D
 * 17:00-18:00 - Grupo 8  - LEIC42D 
 
