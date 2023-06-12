@@ -4,7 +4,7 @@
 
 * 13:30-14:30 - Grupo 1 - LEIC41D
 * 14:30-15:30 - Grupo 1 - LEIC42D
-* 15:30-17:00 - Grupo 2 - LEIC41D
+* 15:30-16:30 - Grupo 2 - LEIC41D
 * 17:00-18:00 - Grupo 2 - LEIC42D
 * 18:00-19:00 - Grupo 3 - LEIC41D
 * 19:30-20:30 - Grupo 1 - LEIC41N
@@ -17,7 +17,7 @@
 * 11:00-12:00 - Grupo 4 - LEIC41D
 * 12:30-13:30 - Grupo 4 - LEIC42D
 * 14:30-15:30 - Grupo 5 - LEIC41D
-* 15:30-17:00 - Grupo 5 - LEIC42D
+* 15:30-16:30 - Grupo 5 - LEIC42D
 * 17:00-18:00 - Grupo 6 - LEIC42D
 
 ## Wednesday, 2022/06/28 - Presencial
