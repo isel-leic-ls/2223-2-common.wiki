@@ -1,5 +1,7 @@
 Informations
-[Final Evaluations Calendar](https://github.com/isel-leic-ls/2223-2-common/wiki/Final-Evaluations-Calendar)
+
+[Final Evaluations Calendar](Final-Evaluations-Calendar)
+
 [LEIC42D and LEIC41N](LEIC42DandLEIC41N)
 
 [LEIC41D](LEIC41D)
