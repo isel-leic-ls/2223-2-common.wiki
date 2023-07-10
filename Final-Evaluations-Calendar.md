@@ -42,10 +42,9 @@
 * 10:00-11:00 - Grupo 10 - LEIC42D
 * 11:00-12:00 - Grupo 11 - LEIC41D
 * 12:30-13:30 - Grupo 11 - LEIC42D
-* 14:30-15:30 - 
+* 14:30-15:30 - Grupo 16 - LEIC41D
 * 15:30-16:30 - Grupo 12 - LEIC42D
-* 16:30-17:15 - Grupo 16 - LEIC41D
-* 17:15-18:00 - Grupo 13 - LEIC41D
+* 17:00-18:00 - Grupo 13 - LEIC41D
 
 
 ## Wednesday, 2022/07/12 - Presencial
