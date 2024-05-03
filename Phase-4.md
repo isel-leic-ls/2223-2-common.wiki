@@ -31,7 +31,7 @@ Host the application on the [Render](https://render.com).
     * Create the tables in the render Postgres database, use psql, pgAdmin or a similar tool.
          * **Note that the connection URL must be in the JDBC format (ex. `jdbc:postgresql://<hostname>.frankfurt-postgres.render.com:<port>/<database>?user=<username>&password=<password>`), so you will need to build it from the information provided in the render dashboard.**
 
-3. On the command line, `gradlew build`
+3. On the command line, run `gradlew build` in the project root directory.
 
 4. Create a [docker](https://docker.com) free account; for more information about the Docker environment, check [here](https://docs.docker.com/get-started/).
 
