@@ -41,16 +41,16 @@ Host the application on the [Render](https://render.com).
 
 7. On the command line, do `docker login`.
 
-8. Create the docker image , on the command line, do `docker build -t <username docker>/img-ls-2223-2-<turma>-g<número-do-grupo> .` (for Mac computers with M1 or M2 include --platform linux/amd64)
+8. Create the docker image , on the command line, do `docker build -t <docker-username>/img-ls-2223-2-<turma>-g<número-do-grupo> .` (for Mac computers with M1 or M2 include --platform linux/amd64)
 
-9. Push the image to docker hub, on the command line, do `docker push <username docker>/img-ls-2223-2-<turma>-g<número-do-grupo>`
+9. Push the image to docker hub, on the command line, do `docker push <docker-username>/img-ls-2223-2-<turma>-g<número-do-grupo>`
 
 10. On the Render web site, go to Account Settings and enable Deploy from external registries
 
 11. On the Render web site, create a new [Web Service](https://dashboard.render.com/select-repo?type=web) with the name `service-ls-2223-2-<turma>-g<número-do-grupo>`
 
     * Select `Deploy an existing image from a registry`
-    * Insert Image URL, `docker.io/<username docker>/img-ls-2223-2-<turma>-g<número-do-grupo>`
+    * Insert Image URL, `docker.io/<docker-username>/img-ls-2223-2-<turma>-g<número-do-grupo>`
     * Add a `JDBC_DATABASE_URL` environment variable to your the new Web Service, using the credentials available in render Postgres dashboard (ex. `jdbc:postgresql://<hostname>.frankfurt-postgres.render.com:<port>/<database>?user=<username>&password=<password>`)
 
 Note: The service port must be obtained from the environment variable `PORT`.
